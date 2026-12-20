@@ -1,6 +1,6 @@
 <!-- Animated Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vWidth=760&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Information+Technology+Student; Python+%8C+HTML+%8C+CSS+Learner;Always+learning%2C+always+building+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vWidth=760&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Information+Technology+Student; Python+%7C+HTML+%7C+CSS+Learner;Always+learning%2C+always+building+%F0%9F%8C%B1" alt="Typing SVG" />
 </div>
 
 <!-- About Section -->
