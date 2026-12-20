@@ -1,43 +1,69 @@
-<!-- Animated Header -->
+<!-- Animated Banner -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vWidth=760&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Information+Technology+Student;%20Python+%7C+HTML+%7C+CSS+Learner;Always+learning%2C+always+building+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Jefrina%20V&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Information%20Technology%20%7C%20Developer%20%7C%20Learner&descSize=18&descAlignY=58" alt="Jefrina V profile banner" />
 </div>
 
-<!-- About Section -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vWidth=760&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Building+ideas+with+code+%F0%9F%92%BB;Learning+every+day+%F0%9F%8C%B1;Java+%7C+Python+%7C+AWS+%7C+Web+Development" alt="Typing SVG" />
+</div>
 
 ## About Me
 
-I am a **B.Tech student in Information Technology** with a growing passion for software development and building practical digital solutions.
+<div align="center">
 
-- Learning **Python, HTML and CSS**
-- Completed in-plant training at **Airports Authority of India, Chennai**
-- Finished my Internship at Infosys Springboard Virtually in Artificial Intelligence
-- Active Participant in Hackathons
-- Solved 142 Problems in LeetCode
-- Focused on continuously improving and collaborating with like-minded people
+> **Turning curiosity into code, and ideas into practical solutions.**
+
+</div>
+
+I am a **B.Tech student in Information Technology** who enjoys learning new technologies and building practical digital solutions.
+
+- Python, Java, HTML and CSS
+- In-plant training at **Airports Authority of India, Chennai**
+- AI internship at **Infosys Springboard**
+- **142 problems solved** on LeetCode
+- Active participant in **hackathons**
 - Pronouns: **She / Her**
-- Fun fact: **I am an extrovert who enjoys learning with others**
+- Fun fact: **An extrovert who loves learning with others**
 
 ## Tech Stack
 
 <div align="center">
 
+### Languages & Web
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Platforms & Tools
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 
 </div>
 
 ## GitHub Overview
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jefrina-V&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Jefrina-V's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jefrina-V&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Jefrina-V&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" alt="Jefrina-V's GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jefrina-V&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Jefrina-V&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jefrina-V&theme=tokyo-night&hide_border=true&area=true&custom_title=Jefrina's%20Contribution%20Activity" alt="Contribution activity graph" />
+</div>
+
+## Achievements
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Jefrina-V&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies" />
 </div>
 
 ## Let's Connect
@@ -46,9 +72,15 @@ I am a **B.Tech student in Information Technology** with a growing passion for s
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jefrina-v-203497329)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jefrina-V)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Jefrina-V)
 
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Jefrina-V&style=for-the-badge&color=7C3AED" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Jefrina-V&style=for-the-badge&color=A78BFA&label=PROFILE+VIEWS" alt="Profile views" />
+</div>
+
+<!-- Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=gradient&customColorList=12,20,24" alt="Footer" />
 </div>
