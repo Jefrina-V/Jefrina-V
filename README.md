@@ -1,14 +1,48 @@
-- 👋 Hi, I’m @Jefrina-V.
-- 👀 I’m more passionate in IT field.
--  💻 Curretly I am learning programming languages python,Html,and CSS.
-- 🌱 I’m currently learning my B.Tech in Information Technology.
-- 📚Completed my In-plant training at Airports Authority of India,chennai.
-- 💞️ I’m looking to collaborate my self with expertise and upskill my self.
-- 📫 How to reach me, Can reach me by LinkedIn (https://www.linkedin.com/in/jefrina-v-203497329?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-- 😄 Pronouns: she
-- ⚡ Fun fact: Extrovert
+<!-- Animated Header -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vWidth=760&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Information+Technology+Student;Python+%7C+HTML+%7C+CSS+Learner;Always+learning%2C+always+building+%F0%9F%8C%B1" alt="Typing SVG" />
+</div>
 
-<!---
-Jefrina-V/Jefrina-V is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<!-- About Section -->
+
+## About Me
+
+I am a **B.Tech student in Information Technology** with a growing passion for software development and building practical digital solutions.
+
+- Learning **Python, HTML and CSS**
+- Completed in-plant training at **Airports Authority of India, Chennai**
+- Focused on continuously improving and collaborating with like-minded people
+- Pronouns: **She / Her**
+- Fun fact: **I am an extrovert who enjoys learning with others**
+
+## Tech Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+## GitHub Overview
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jefrina-V&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Jefrina-V's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jefrina-V&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+
+## Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jefrina-v-203497329)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jefrina-V)
+
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Jefrina-V&style=for-the-badge&color=7C3AED" alt="Profile views" />
+</div>
