@@ -1,13 +1,13 @@
+<p align="center">
+  <img src="profile-art.svg" alt="Illustration of books, painting, drawing, and creativity" width="100%" />
+</p>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1100&color=C4B5FD&center=true&vCenter=true&width=1100&height=90&lines=Hi%2C+I%27m+Jefrina+%F0%9F%91%8B;Aspiring+AI%2FML+Engineer+%C2%B7+B.Tech+Information+Technology+Student;Exploring+AI%2C+machine+learning%2C+and+cybersecurity;Learning%2C+building%2C+and+creating+every+day" alt="Hi, I'm Jefrina — Aspiring AI/ML Engineer, B.Tech Information Technology Student. Exploring AI, machine learning, and cybersecurity — learning, building, and creating every day." width="100%" />
   <br />
   <a href="https://www.linkedin.com/in/jefrina-v-203497329"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
   <a href="https://github.com/Jefrina-V"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"></a>
 </div>
-
-<p align="center">
-  <img src="profile-art.svg" alt="Illustration of books, painting, drawing, and creativity" width="100%" />
-</p>
 
 ## 🌸 About Me
 
