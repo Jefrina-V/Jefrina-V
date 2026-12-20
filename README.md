@@ -1,10 +1,10 @@
 <!-- Animated Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Jefrina%20V&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Information%20Technology%20%7C%20Developer%20%7C%20Learner&descSize=18&descAlignY=58" alt="Jefrina V profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Jefrina%20V&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20AI%2FML%20Engineer&descSize=18&descAlignY=58" alt="Jefrina V profile banner" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vWidth=760&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Building+ideas+with+code+%F0%9F%92%BB;Learning+every+day+%F0%9F%8C%B1;Java+%7C+Python+%7C+AWS+%7C+Web+Development" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=A78BFA&center=true&vWidth=760&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Building+ideas+with+code+%F0%9F%92%BB;Learning+every+day+%F0%9F%8C%B1;Aspiring+AI%2FML+Engineer" alt="Typing SVG" />
 </div>
 
 ## About Me
@@ -39,6 +39,8 @@ I am a **B.Tech student in Information Technology** who enjoys learning new tech
 ### Platforms & Tools
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Google AI Studio](https://img.shields.io/badge/Google%20AI%20Studio-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
@@ -54,16 +56,6 @@ I am a **B.Tech student in Information Technology** who enjoys learning new tech
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Jefrina-V&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jefrina-V&theme=tokyo-night&hide_border=true&area=true&custom_title=Jefrina's%20Contribution%20Activity" alt="Contribution activity graph" />
-</div>
-
-## Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Jefrina-V&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies" />
 </div>
 
 ## Let's Connect
