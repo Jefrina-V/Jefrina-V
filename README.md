@@ -22,9 +22,9 @@ I'm a **B.Tech Information Technology student** curious about technology, creati
 
 **A good book, a splash of color, and a blank page are my favorite ways to recharge.**
 
-![Reading books](https://img.shields.io/badge/Reading-Books-8B5CF6?style=for-the-badge&logo=bookstack&logoColor=white)
-![Painting](https://img.shields.io/badge/Painting-Create-E879A9?style=for-the-badge&logo= 어?&logoColor=white)
-![Drawing](https://img.shields.io/badge/Drawing-Sketch-38BDF8?style=for-the-badge&logo=drawio&logoColor=white)
+![Reading books](https://img.shields.io/badge/Reading_Books-%F0%9F%93%9A-8B5CF6?style=for-the-badge)
+![Painting](https://img.shields.io/badge/Painting-%F0%9F%8E%A8-E879A9?style=for-the-badge)
+![Drawing](https://img.shields.io/badge/Drawing-%E2%9C%8F%EF%B8%8F-38BDF8?style=for-the-badge)
 
 </div>
 
