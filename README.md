@@ -71,7 +71,9 @@ _Add your real projects and repository links below; replace each placeholder bef
 
 *Away from the screen, you'll find me with a good book, a paintbrush, or a fresh page to draw on.*
 
-![Reading books](https://img.shields.io/badge/Reading_Books-8B5CF6?style=for-the-badge&logo=bookstack&logoColor=white) ![Painting](https://img.shields.io/badge/Painting-E879A9?style=for-the-badge&logo=基金会&logoColor=white) ![Drawing](https://img.shields.io/badge/Drawing-38BDF8?style=for-the-badge&logo=drawio&logoColor=white)
+![Reading Books](https://img.shields.io/badge/Reading_Books-8B5CF6?style=for-the-badge)
+![Painting](https://img.shields.io/badge/Painting-E879A9?style=for-the-badge)
+![Drawing](https://img.shields.io/badge/Drawing-38BDF8?style=for-the-badge)
 
 </div>
 
