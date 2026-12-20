@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17152E"/>
+      <stop offset="0.52" stop-color="#30255D"/>
+      <stop offset="1" stop-color="#49326B"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F3A6C8"/><stop offset="1" stop-color="#D77DAE"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFE3A0"/><stop offset="1" stop-color="#EBAF69"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A6D8F5"/><stop offset="1" stop-color="#82AEEB"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="1060" cy="48" r="115" fill="#A78BFA" opacity=".1"/>
+  <circle cx="1090" cy="320" r="150" fill="#F3A6C8" opacity=".08"/>
+  <circle cx="565" cy="46" r="3" fill="#FFE3A0" opacity=".8"/>
+  <circle cx="687" cy="303" r="4" fill="#A6D8F5" opacity=".8"/>
+  <circle cx="94" cy="295" r="3" fill="#F3A6C8" opacity=".9"/>
+  <path d="M77 91c15-20 33-20 48 0M101 69v44" stroke="#A78BFA" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <text x="92" y="145" fill="#C4B5FD" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">A LITTLE ABOUT ME</text>
+  <text x="88" y="202" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="38" font-weight="700">Curiosity, creativity</text>
+  <text x="88" y="249" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="38" font-weight="700">&amp; a little bit of code</text>
+  <text x="91" y="290" fill="#D8D2EB" font-family="Arial,sans-serif" font-size="17">Aspiring AI/ML Engineer · lifelong learner · creative soul</text>
+  <!-- Reading card -->
+  <g transform="translate(720 94) rotate(-8 76 88)">
+    <rect x="0" y="0" width="145" height="184" rx="18" fill="#FFFFFF" opacity=".08"/>
+    <path d="M30 55c20-9 37-6 44 2v75c-10-9-26-10-44-2V55Z" fill="url(#blue)"/>
+    <path d="M74 57c10-8 26-11 45-2v75c-18-8-34-7-45 2V57Z" fill="#D3E8F8"/>
+    <path d="M74 57v75" stroke="#6B73A4" stroke-width="3"/>
+    <path d="M39 71h24M39 83h24M86 71h23M86 83h23" stroke="#717BA8" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+    <text x="72" y="163" text-anchor="middle" fill="#F4F0FF" font-family="Arial,sans-serif" font-size="14" font-weight="600">READ</text>
+  </g>
+  <!-- Painting card -->
+  <g transform="translate(900 83) rotate(6 76 88)">
+    <rect x="0" y="0" width="145" height="184" rx="18" fill="#FFFFFF" opacity=".08"/>
+    <path d="M73 48c-27 0-46 17-46 41 0 18 13 32 30 32h7c6 0 9-5 7-10l-4-9c-2-5 1-9 7-9h9c15 0 26-12 26-27 0-10-14-18-36-18Z" fill="#F6EAF8"/>
+    <circle cx="54" cy="72" r="7" fill="#E879A9"/>
+    <circle cx="74" cy="63" r="7" fill="#8B5CF6"/>
+    <circle cx="92" cy="75" r="7" fill="#F2BC72"/>
+    <circle cx="50" cy="94" r="7" fill="#77B9E8"/>
+    <path d="m94 109 20 24M104 101l20 24" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+    <path d="m91 105 13-4-6 13" fill="#E879A9"/>
+    <text x="72" y="163" text-anchor="middle" fill="#F4F0FF" font-family="Arial,sans-serif" font-size="14" font-weight="600">PAINT</text>
+  </g>
+  <!-- Drawing card -->
+  <g transform="translate(1055 99) rotate(-5 60 78)">
+    <rect x="0" y="0" width="112" height="165" rx="18" fill="#FFFFFF" opacity=".08"/>
+    <path d="m39 107 7-25 43-43 18 18-43 43-25 7Z" fill="url(#gold)"/>
+    <path d="m89 39 8-8c3-3 8-3 11 0l7 7c3 3 3 8 0 11l-8 8" fill="#E9A8C6"/>
+    <path d="m39 107 7-25 18 18-25 7Z" fill="#F2D8B5"/>
+    <path d="m57 77 18 18" stroke="#A57972" stroke-width="3" opacity=".7"/>
+    <path d="M34 122c17-8 31-4 44 2" stroke="#B6A8EB" stroke-width="3" stroke-linecap="round"/>
+    <text x="56" y="147" text-anchor="middle" fill="#F4F0FF" font-family="Arial,sans-serif" font-size="13" font-weight="600">DRAW</text>
+  </g>
+  <path d="M682 158h20M692 148v20" stroke="#F3A6C8" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M1170 65h15M1177.5 57.5v15" stroke="#FFE3A0" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+</svg>
