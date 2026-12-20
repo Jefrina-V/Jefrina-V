@@ -1,62 +1,90 @@
 <div align="center">
-  <img src="profile-art.svg" alt="A custom illustration celebrating reading, painting, drawing, and a love of code" width="100%" />
+  <img src="profile-art.svg" alt="Jefrina's profile banner featuring books, painting, drawing, and code" width="100%" />
   <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=C4B5FD&center=true&vWidth=700&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Aspiring+AI%2FML+Engineer;Learning%2C+building%2C+and+creating+every+day" alt="Hi, I'm Jefrina — aspiring AI/ML engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1100&color=C4B5FD&center=true&vWidth=700&lines=Aspiring+AI%2FML+Engineer;Information+Technology+Student;Learning+%7C+Building+%7C+Creating" alt="Aspiring AI/ML Engineer — IT student — learning, building, creating" />
   <br />
   <a href="https://www.linkedin.com/in/jefrina-v-203497329"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://github.com/Jefrina-V"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
 </div>
 
-## ✨ A little about me
+## About Me
 
-I'm a **B.Tech Information Technology student** curious about technology, creative problem-solving, and the possibilities of AI. I enjoy learning by building, exploring new ideas, and sharing the journey with others.
+Hello! I'm **Jefrina**, a **B.Tech Information Technology student** with a growing interest in artificial intelligence and machine learning. I enjoy learning through hands-on projects, solving problems, and exploring how technology can turn ideas into useful solutions. I'm working toward becoming an **AI/ML Engineer** and always welcome opportunities to learn and collaborate.
 
-| 🎓 Learning | 💼 Experience | 🧩 Outside the classroom |
-|:--|:--|:--|
-| Python, Java, HTML & CSS | In-plant training at **Airports Authority of India, Chennai** | Active hackathon participant |
-| Aspiring AI/ML Engineer | AI internship with **Infosys Springboard** | **142** LeetCode problems solved |
+## Technical Skills
 
-## 🎨 My creative corner
+**Programming languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+**Web fundamentals**  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frameworks**  
+_Add frameworks you use here._
+
+**Databases**  
+_Add databases you use here._
+
+**Platforms & tools**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google AI Studio](https://img.shields.io/badge/Google%20AI%20Studio-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## Featured Projects
+
+_Add your real projects and repository links below; replace each placeholder before sharing._
+
+| Project | What it does | Built with | Repository |
+|:--|:--|:--|:--|
+| **[Project name]** | [One-line project description] | [Technologies used] | [GitHub link] |
+| **[Project name]** | [One-line project description] | [Technologies used] | [GitHub link] |
+
+## Certifications, Workshops & Hackathons
+
+**Certifications**
+- Artificial Intelligence
+- Prompt Engineering
+- Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- C Programming
+- Retrieval-Augmented Generation (RAG)
+- Hands-on Python Machine Learning with Real-World Projects
+
+**Workshop**
+- Hands-on Data Science using Python
+
+**Hackathons**
+- **Winner** — Internal Hackathon for SIH 2026
+- Participant — Bharatiya Antariksh Hackathon 2026, ISRO
+
+## GitHub Statistics
 
 <div align="center">
-
-**A good book, a splash of color, and a blank page are my favorite ways to recharge.**
-
-![Reading books](https://img.shields.io/badge/Reading_Books-%F0%9F%93%9A-8B5CF6?style=for-the-badge)
-![Painting](https://img.shields.io/badge/Painting-%F0%9F%8E%A8-E879A9?style=for-the-badge)
-![Drawing](https://img.shields.io/badge/Drawing-%E2%9C%8F%EF%B8%8F-38BDF8?style=for-the-badge)
-
-</div>
-
-## 💻 Things I work with
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Google AI Studio](https://img.shields.io/badge/Google%20AI%20Studio-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)
-
-</div>
-
-## 📊 GitHub at a glance
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jefrina-V&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Jefrina's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jefrina-V&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Jefrina's top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jefrina-V&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Jefrina's GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jefrina-V&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Jefrina's most-used programming languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=Jefrina-V&theme=tokyonight&hide_border=true&border_radius=12" alt="Jefrina's GitHub contribution streak" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jefrina-V&theme=tokyo-night&hide_border=true&area=true" alt="Jefrina's GitHub contribution activity graph" />
+</div>
+
+## My Creative Corner
+
+<div align="center">
+
+*Away from the screen, you'll find me with a good book, a paintbrush, or a fresh page to draw on.*
+
+![Reading books](https://img.shields.io/badge/Reading_Books-8B5CF6?style=for-the-badge&logo=bookstack&logoColor=white) ![Painting](https://img.shields.io/badge/Painting-E879A9?style=for-the-badge&logo=基金会&logoColor=white) ![Drawing](https://img.shields.io/badge/Drawing-38BDF8?style=for-the-badge&logo=drawio&logoColor=white)
+
+</div>
+
+## Connect With Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/jefrina-v-203497329"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Jefrina on LinkedIn" /></a>
+  <a href="https://github.com/Jefrina-V"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow Jefrina on GitHub" /></a>
 </div>
 
 <div align="center">
   <br />
   <img src="https://komarev.com/ghpvc/?username=Jefrina-V&style=flat-square&color=8B5CF6&label=PROFILE+VISITORS" alt="Profile visitors" />
   <br /><br />
-  <sub>Thanks for stopping by — keep learning and creating ✨</sub>
+  <sub>Thanks for visiting — keep learning and creating ✨</sub>
 </div>
