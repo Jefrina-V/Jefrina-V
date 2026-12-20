@@ -107,6 +107,32 @@ AI-powered platform that compares curricula with technology job roles and genera
 
 <br>
 
+## 💼 Internship & Training Experience
+
+### 1. Artificial Intelligence – Virtual Internship
+
+**Infosys Springboard** | *29 June 2026 – 31 August 2026*
+
+- Completed a structured virtual internship focused on Artificial Intelligence.
+- Gained hands-on experience in data preprocessing and Exploratory Data Analysis (EDA).
+- Worked on machine learning model building using Python.
+- Completed practical assignments using Pandas, Matplotlib and Scikit-learn.
+
+**Technologies:** Python | Pandas | Matplotlib | Scikit-learn | Machine Learning
+
+### 2. IT Infrastructure – In-Plant Training
+
+**Airports Authority of India** | *16 June 2025 – 21 June 2025*
+
+- Completed short-term in-plant training focused on IT infrastructure.
+- Gained exposure to network architecture and infrastructure management.
+- Developed an understanding of hardware and software systems.
+- Learned about IT infrastructure supporting large-scale airport operations.
+
+**Areas Covered:** Network Architecture | IT Infrastructure | Hardware & Software Systems | Infrastructure Management
+
+<br>
+
 ## 📊 GitHub Overview
 
 <div align="center">
