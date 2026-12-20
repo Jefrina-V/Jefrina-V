@@ -1,6 +1,6 @@
 <!-- Animated Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vWidth=760&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Information+Technology+Student;Python+%7C+HTML+%7C+CSS+Learner;Always+learning%2C+always+building+%F0%9F%8C%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vWidth=760&lines=Hi%2C+I'm+Jefrina+%F0%9F%91%8B;Information+Technology+Student; Python+%6C+HTML+%6C+CSS+Learner;Always+learning%2C+always+building+%F0%9F%8C%B1" alt="Typing SVG" />
 </div>
 
 <!-- About Section -->
@@ -11,6 +11,8 @@ I am a **B.Tech student in Information Technology** with a growing passion for s
 
 - Learning **Python, HTML and CSS**
 - Completed in-plant training at **Airports Authority of India, Chennai**
+- Finished my Internship at Infosys Springboard Virtually in Artificial Intelligence
+- Active Participant in Hackathons
 - Focused on continuously improving and collaborating with like-minded people
 - Pronouns: **She / Her**
 - Fun fact: **I am an extrovert who enjoys learning with others**
