@@ -10,9 +10,7 @@
 
 > **Curiosity is the engine. Learning is the journey. Creating is the destination.**
 
-I'm Jefrina, a **B.Tech Information Technology student** exploring the intersection of **Artificial Intelligence, Machine Learning, Cybersecurity, and Generative AI**.
-
-I enjoy transforming ideas into practical solutions, learning through hands-on projects, and building technology that creates meaningful impact.
+I'm Jefrina, a **B.Tech Information Technology student** exploring the intersection of **Artificial Intelligence, Machine Learning, Cybersecurity, and Generative AI**. I enjoy transforming ideas into practical solutions, learning through hands-on projects, and building technology that creates meaningful impact.
 
 <br>
 
