@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1100&color=C4B5FD&center=true&vCenter=true&width=1100&height=90&lines=Hi%2C+I%27m+Jefrina+%F0%9F%91%8B;Aspiring+AI%2FML+Engineer+%C2%B7+B.Tech+Information+Technology+Student;Exploring+AI+and+machine+learning%E2%80%94+learning%2C+building%2C+and+creating+every+day" alt="Hi, I'm Jefrina — Aspiring AI/ML Engineer, B.Tech Information Technology Student. Exploring AI and machine learning — learning, building, and creating every day." width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=1100&color=C4B5FD&center=true&vCenter=true&width=1100&height=100&lines=Hi%2C+I%27m+Jefrina+%F0%9F%91%8B;Aspiring+AI%2FML+Engineer+%C2%B7+B.Tech+Information+Technology+Student;Exploring+AI+and+machine+learning%E2%80%94+learning%2C+building%2C+and+creating+every+day" alt="Hi, I'm Jefrina — Aspiring AI/ML Engineer, B.Tech Information Technology Student. Exploring AI and machine learning — learning, building, and creating every day." width="100%" />
 </div>
 
 ## 🌸 About Me
