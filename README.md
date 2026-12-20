@@ -19,23 +19,18 @@ Hello! I'm **Jefrina**, a **B.Tech Information Technology student** with a growi
 **Web fundamentals**  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Frameworks**  
-_Add frameworks you use here._
-
 **Databases**  
-_Add databases you use here._
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Platforms & tools**  
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Google AI Studio](https://img.shields.io/badge/Google%20AI%20Studio-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## Featured Projects
+## 🚀 Featured Projects
 
-_Add your real projects and repository links below; replace each placeholder before sharing._
-
-| Project | What it does | Built with | Repository |
+| **Project** | **What it does** | **Built with** | **Repository** |
 |:--|:--|:--|:--|
-| **[Project name]** | [One-line project description] | [Technologies used] | [GitHub link] |
-| **[Project name]** | [One-line project description] | [Technologies used] | [GitHub link] |
+| **NetShield AI** | Dockerized full-stack security platform featuring live packet capture, ML-based network anomaly detection, real-time threat alerting and role-based access control (RBAC). | Python, Machine Learning, Docker, Full-Stack Development | [View Project](YOUR_REPOSITORY_LINK) |
+| **AI-Based Curriculum Gap Analyzer** | AI-powered skill-gap analyzer that identifies curriculum gaps against technology job roles and generates adaptive career roadmaps. | Python, Artificial Intelligence, Generative AI | [View Project](YOUR_REPOSITORY_LINK) |
 
 ## Certifications, Workshops & Hackathons
 
@@ -61,8 +56,6 @@ _Add your real projects and repository links below; replace each placeholder bef
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jefrina-V&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Jefrina's most-used programming languages" />
   <br />
   <img src="https://streak-stats.demolab.com?user=Jefrina-V&theme=tokyonight&hide_border=true&border_radius=12" alt="Jefrina's GitHub contribution streak" />
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jefrina-V&theme=tokyo-night&hide_border=true&area=true" alt="Jefrina's GitHub contribution activity graph" />
 </div>
 
 ## My Creative Corner
