@@ -25,6 +25,18 @@ I am a **B.Tech student in Information Technology** who enjoys learning new tech
 - Pronouns: **She / Her**
 - Fun fact: **An extrovert who loves learning with others**
 
+## My Creative Corner
+
+<div align="center">
+
+*When I step away from the screen, I love getting lost in a good story and making something by hand.*
+
+[![Reading books](https://img.shields.io/badge/Reading_Books-%F0%9F%93%9A-8B5CF6?style=for-the-badge)](https://github.com/Jefrina-V)
+[![Painting](https://img.shields.io/badge/Painting-%F0%9F%8E%A8-E879A9?style=for-the-badge)](https://github.com/Jefrina-V)
+[![Drawing](https://img.shields.io/badge/Drawing-%E2%9C%8F%EF%B8%8F-38BDF8?style=for-the-badge)](https://github.com/Jefrina-V)
+
+</div>
+
 ## Tech Stack
 
 <div align="center">
