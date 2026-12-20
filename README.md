@@ -145,4 +145,6 @@ AI-powered platform that compares curricula with technology job roles and genera
 
 <div align="center">
   <sub>Thank you for visiting — let's learn, build, and create something meaningful ✨</sub>
+  <br><br>
+  <img src="https://komarev.com/ghpvc/?username=Jefrina-V&style=flat-square&color=8B5CF6&label=PROFILE+VISITS" alt="Profile visit count">
 </div>
