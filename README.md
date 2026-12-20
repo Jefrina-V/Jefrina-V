@@ -29,8 +29,8 @@ Hello! I'm **Jefrina**, a **B.Tech Information Technology student** with a growi
 
 | **Project** | **What it does** | **Built with** | **Repository** |
 |:--|:--|:--|:--|
-| **NetShield AI** | Dockerized full-stack security platform featuring live packet capture, ML-based network anomaly detection, real-time threat alerting and role-based access control (RBAC). | Python, Machine Learning, Docker, Full-Stack Development | [View Project](YOUR_REPOSITORY_LINK) |
-| **AI-Based Curriculum Gap Analyzer** | AI-powered skill-gap analyzer that identifies curriculum gaps against technology job roles and generates adaptive career roadmaps. | Python, Artificial Intelligence, Generative AI | [View Project](YOUR_REPOSITORY_LINK) |
+| **NetShield AI** | Dockerized full-stack security platform featuring live packet capture, ML-based network anomaly detection, real-time threat alerting and role-based access control (RBAC). | Python, Machine Learning, Docker, Full-Stack Development | [View Project](https://github.com/Jefrina-V/netsheild-ai) |
+| **AI-Based Curriculum Gap Analyzer** | AI-powered skill-gap analyzer that identifies curriculum gaps against technology job roles and generates adaptive career roadmaps. | Python, Artificial Intelligence, Generative AI | [View Project](https://github.com/Jefrina-V/SkillBridge-AI) |
 
 ## Certifications, Workshops & Hackathons
 
