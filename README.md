@@ -1,14 +1,16 @@
 <div align="center">
-  <img src="profile-art.svg" alt="Jefrina V — Aspiring AI/ML Engineer" width="100%" />
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=C4B5FD&center=true&vWidth=760&lines=Aspiring+AI%2FML+Engineer;Building+at+the+edge+of+AI+%26+Security;Learning+every+day+%7C+Creating+with+purpose" alt="Typing introduction" />
-  <br>
-  <a href="https://www.linkedin.com/in/jefrina-v-203497329"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Jefrina-V"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://komarev.com/ghpvc/?username=Jefrina-V&style=for-the-badge&color=8B5CF6&label=PROFILE+VISITORS" alt="Profile visitors">
+  <h1>Hi, I'm Jefrina 👋</h1>
+  <p><strong>Aspiring AI/ML Engineer</strong> · B.Tech Information Technology Student</p>
+  <p>Exploring AI, machine learning, and cybersecurity — learning, building, and creating every day.</p>
+  <p>
+    <a href="https://www.linkedin.com/in/jefrina-v-203497329"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+    <a href="https://github.com/Jefrina-V"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"></a>
+  </p>
 </div>
 
-<br>
+<p align="center">
+  <img src="profile-art.svg" alt="Illustration of books, painting, drawing, and creativity" width="100%" />
+</p>
 
 ## 🌸 About Me
 
