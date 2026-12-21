@@ -72,6 +72,21 @@ AI-powered platform that compares curricula with technology job roles and genera
 
 </td>
 </tr>
+<tr>
+<td width="50%">
+
+### 🔄 Project Echo
+
+AI-powered self-healing software platform that predicts failures, monitors system health, analyzes root causes, generates automated code fixes, and creates intelligent tests.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-E879A9?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+[<kbd>View Repository</kbd>](https://github.com/Jefrina-V/Project-Echo)
+
+</td>
+</tr>
 </table>
 
 <br>
